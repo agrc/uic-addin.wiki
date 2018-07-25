@@ -10,16 +10,17 @@
 
 [conventional changelog](https://github.com/conventional-changelog/conventional-changelog/tree/master/packages/conventional-changelog-cli)
 
-`npm install -g conventional-changelog-cli`  
-`conventional-changelog -p angular -i CHANGELOG.md -s -r 0`
+`npm install -g conventional-changelog-cli` 
+`conventional-changelog -p angular -i CHANGELOG.md -s` 
 
 ## Releasing
 
-1. Update `Config.daml` version
-1. Run `conventional-changelog` command
-1. Commit changes
-1. Generate release on github
-1. Come up with release name
+1. Bump `Config.daml` and `package.json` version
+1. Run `conventional-changelog -p angular -i CHANGELOG.md -s`
+1. Commit changes `release: x.x.x`
+1. Push to github
+1. Create release on github
+1. Come up with release name [Adjective](https://www.randomlists.com/random-adjectives) + [Dog](https://www.getrandomthings.com/list-dogs.php)
 1. Run a release build
 1. Copy `/bin/Release/uic-addin.esriAddinX` to the release assets
 1. Mark as pre-release if using the `-beta.x`
