@@ -10,7 +10,7 @@
 
 [conventional changelog](https://github.com/conventional-changelog/conventional-changelog/tree/master/packages/conventional-changelog-cli)
 
-`npm install -g conventional-changelog-cli` 
+`npm install -g conventional-changelog-cli`  
 `conventional-changelog -p angular -i CHANGELOG.md -s` 
 
 ## Releasing
