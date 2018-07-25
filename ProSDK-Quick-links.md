@@ -3,3 +3,5 @@
 [Available Controls](https://github.com/Esri/arcgis-pro-sdk/wiki/ProConcepts-Framework)
 
 [Brushes](http://arcgis.github.io/arcgis-pro-sdk/content/brushescolors/brushes.html)
+
+[Icon References](https://github.com/Esri/arcgis-pro-sdk/wiki/DAML-ID-Reference-Icons)
